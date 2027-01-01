@@ -194,3 +194,9 @@ reviewable and repeatable rather than one-off:
   [#4](https://github.com/emirkuljanin/hn-visual-feed/pull/4)).
 - **CI** (GitHub Actions) repeats the agent's local checks on every PR, so "it passed on my machine" is not the
   last word.
+
+## Licence
+
+[MIT](LICENSE). Two bundled parts come from Google and keep their own licence, Apache 2.0: the text embedding model
+([`NOTICE.md`](core/imagegen/NOTICE.md)) and three agent skills
+([`THIRD_PARTY.md`](.claude/skills/THIRD_PARTY.md)).
